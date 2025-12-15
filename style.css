@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: aliceblue;
+    padding: 2px;
+
+}
+header h1{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+.gallery{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    gap: 1rem;
+   
+}
+.image{
+    background-color: aliceblue;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    box-shadow: black;
+    
+}
+
+ /* .gallery{
+     
+    width: 80%;
+    margin: auto;
+    display: flex;
+    gap: 1rem; 
+    
+   
+    
+}
+
+.image{
+    background-color: aliceblue;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 0 10px black;
+    
+}
+.image img{
+    width: 80%;
+    height: auto;
+    border-radius: 1rem;
+
+}
+.image p{
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    text-align: center;
+} */
